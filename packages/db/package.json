@@ -7,7 +7,7 @@
     "test": "vitest run --passWithNoTests"
   },
   "keywords": [],
-  "author": "",
+  "author": "Divyajyoti",
   "license": "ISC",
   "type": "module",
   "dependencies": {
